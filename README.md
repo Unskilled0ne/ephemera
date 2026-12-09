@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `ephemera` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # ephemera
 
 **Sensitive responses marked `no-store` — secret data proven kept out of caches both ways in CI.**
